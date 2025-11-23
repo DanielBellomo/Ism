@@ -9,3 +9,5 @@ except ValueError:
     exit()
 
 weekly_pages= pages*7
+
+print(f"You will read about {weekly_pages:.0f} pages this week.")
