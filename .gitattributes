@@ -1,3 +1,11 @@
 print("Welcome to my Pythron program!")
 
 pages=input("How many pages have you read today? ")
+
+try:
+    pages=float(pages)
+except ValueError:
+    print("Please enter a valid number.")
+    exit()
+
+weekly_pages= pages*7
