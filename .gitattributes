@@ -1,1 +1,3 @@
 print("Welcome to my Pythron program!")
+
+pages=input("How many pages have you read today? ")
